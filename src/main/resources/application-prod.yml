@@ -1,0 +1,8 @@
+starttls:
+  enable: true
+
+server:
+  port: 9513
+
+jwt:
+  secret: ${JWT_KEY}
